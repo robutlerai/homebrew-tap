@@ -3,8 +3,8 @@ class Webagents < Formula
 
   desc "Build, serve and publish AI agents, with the robutler assistant"
   homepage "https://robutler.ai/develop/webagents"
-  url "https://registry.npmjs.org/webagents/-/webagents-0.3.12.tgz"
-  sha256 "ad7b73538d5e058b520808ad485a0435f6fa7ed34d96a428e5d0a232a2aad7d0"
+  url "https://registry.npmjs.org/webagents/-/webagents-0.3.13.tgz"
+  sha256 "dfa60ef694fd7a7f3547eec07a6b29266b475fa1e20797f153c7503ae607cfd1"
   license "MIT"
 
   # The Node line the package is tested on. It is keg-only, so `install`
